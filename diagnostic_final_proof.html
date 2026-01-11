@@ -1,0 +1,223 @@
+
+    <html>
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+        <style>
+          body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; padding: 40px; color: #333; line-height: 1.5; }
+          h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-bottom: 20px; font-size: 24px; }
+          h2 { color: #2980b9; margin-top: 30px; border-left: 5px solid #e67e22; padding-left: 10px; font-size: 18px; }
+          p { margin-bottom: 10px; text-align: justify; }
+          
+          .header-box { display: flex; justify-content: space-between; margin-bottom: 30px; background: #f8f9fa; padding: 20px; border-radius: 8px; border: 1px solid #ddd; }
+          .info-block div { margin-bottom: 5px; font-size: 14px; }
+          .warning-box { background: #fff3cd; color: #856404; padding: 15px; border: 1px solid #ffeeba; border-radius: 5px; text-align: center; margin-bottom: 30px; font-weight: bold; }
+          
+          table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 12px; }
+          th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+          th { background-color: #f2f2f2; color: #333; font-weight: bold; }
+          tr:nth-child(even) { background-color: #fcfcfc; }
+          
+          .page-break { page-break-before: always; }
+          .tag { display: inline-block; padding: 2px 6px; border-radius: 4px; font-size: 10px; margin-right: 4px; background: #eee; color: #555; }
+          
+          .analysis-card { background: #fdfefe; border-left: 4px solid #3498db; padding: 15px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); white-space: pre-wrap; }
+          .treatment-card { background: #f0f4c3; border-left: 4px solid #c0ca33; padding: 15px; margin-bottom: 15px; white-space: pre-wrap; }
+          .footer { margin-top: 30px; font-size: 10px; color: #94a3b8; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 10px; }
+
+          
+  .chart-container { width: 100%; margin: 20px 0; }
+  .bar-row { display: flex; align-items: center; margin-bottom: 8px; font-size: 12px; }
+  .bar-label { width: 220px; font-weight: bold; color: #444; }
+  .bar-track { flex: 1; background: #eee; height: 18px; border-radius: 4px; overflow: hidden; margin: 0 10px; }
+  .bar-fill { height: 100%; display: flex; align-items: center; justify-content: flex-end; padding-right: 5px; color: white; font-size: 10px; transition: width 0.5s; }
+  .bar-value { width: 40px; text-align: right; font-weight: bold; color: #333; }
+  .level-initial { background: #e74c3c; }
+  .level-en-cours { background: #f39c12; }
+  .level-stabilise { background: #3498db; }
+  .level-consolide { background: #2ecc71; }
+  .lever-fill { background: #e67e22; }
+
+        </style>
+      </head>
+      <body>
+
+        <!-- PAGE 1: CONTEXTE & SYNTHÈSE -->
+        <div class="header-box" style="display: block;">
+          <!-- Ligne 1 : Établissement (Centre) & Enseignant (Droite) -->
+          <div style="border-bottom: 1px solid #ddd; padding-bottom: 10px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center;">
+              <div style="width: 25%;">
+                <span style="font-size: 10px; color: #666;">ROYAUME DU MAROC<br>MINISTÈRE DE L'ÉDUCATION NATIONALE</span>
+              </div>
+              <div style="flex: 1; text-align: center; font-size: 16px; font-weight: bold; text-transform: uppercase;">
+                Lycée Ibn Sina
+              </div>
+              <div style="width: 25%; text-align: right; font-weight: bold;">
+                Prof. Prof. EL AMRANI
+              </div>
+          </div>
+
+          <!-- Ligne 2 : Détails Séance -->
+          <div style="display: flex; justify-content: space-between;">
+              <div class="info-block">
+                 <div><strong>Classe :</strong> 2BAC-PC1</div>
+                 <div><strong>Date :</strong> 04/01/2026</div>
+              </div>
+              <div class="info-block" style="text-align:right;">
+                 <div><strong>Activité :</strong> VITESSE</div>
+                 <div><strong>Année Scolaire :</strong> 2025/2026</div>
+              </div>
+          </div>
+        </div>
+
+        <div class="warning-box">
+          ⚠️ BILAN DIAGNOSTIQUE - NON CERTIFICATIF<br>
+          Aucune note finale ne doit être déduite de ce document.
+        </div>
+
+        <h1>1. Synthèse de la Séance</h1>
+        
+        <h2>Synthèse des Observations</h2>
+        <h2>Synthèse des Observations</h2>
+        <!-- CHART REMOVED FOR DIAGNOSTIC (QUALITATIVE ONLY) -->
+        <p><em>Analyse de la répartition des profils d'apprentissage (Approche qualitative).</em></p>
+        
+        <div class="analysis-card">
+           Le profil général de la classe se caractérise par une dominance du **Consolidé** (0% des effectifs). Le groupe démontre une excellente maîtrise des attendus, ouvrant la voie à un travail de perfectionnement et de performance pure.
+        </div>
+
+        <h2>Tendances Techniques (Leviers)</h2>
+        <h2>Tendances Techniques (Leviers)</h2>
+        <!-- CHART REMOVED FOR DIAGNOSTIC (QUALITATIVE ONLY) -->
+        <p><em>Principaux obstacles techniques observés sur le groupe.</em></p>
+
+        <div class="page-break"></div>
+
+        <!-- PAGE 2: OBSERVATIONS INDIVIDUELLES -->
+        <h1>2. Observations Individuelles</h1>
+        <table>
+          <thead>
+            <tr>
+              <th style="width: 25%;">Élève</th>
+              <th style="width: 20%;">Perf. Brute</th>
+              <th style="width: 35%;">Leviers Techniques</th>
+              <th style="width: 20%;">Bilan Obs.</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td><strong>Ali Idrissi</strong></td>
+                <td>
+                  10.2 s<br>
+                  <em style="font-size:10px; color:#666;">Performance très avancée</em>
+                </td>
+                <td>Départ, Création Vitesse</td>
+                <td>
+                   <span class="tag" style="background:#e8f5e9; color:#2e7d32">Priorité : Construction des fondamentaux techniques</span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td><strong>Sara Benani</strong></td>
+                <td>
+                  8.9 s<br>
+                  <em style="font-size:10px; color:#666;">Performance très avancée</em>
+                </td>
+                <td>-</td>
+                <td>
+                   <span class="tag" style="background:#e8f5e9; color:#2e7d32">Indicateurs : Profil stabilisé, optimisation possible</span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td><strong>Omar Fassi</strong></td>
+                <td>
+                  9.5 s<br>
+                  <em style="font-size:10px; color:#666;">Performance très avancée</em>
+                </td>
+                <td>Redressement</td>
+                <td>
+                   <span class="tag" style="background:#e8f5e9; color:#2e7d32">Indicateurs : Profil stabilisé, optimisation possible</span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td><strong>Youssef Rami</strong></td>
+                <td>
+                  11 s<br>
+                  <em style="font-size:10px; color:#666;">Performance très avancée</em>
+                </td>
+                <td>Départ, Maintien</td>
+                <td>
+                   <span class="tag" style="background:#e8f5e9; color:#2e7d32">Priorité : Stabilisation technique pour progresser</span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td><strong>Nadia Tazi</strong></td>
+                <td>
+                  10.8 s<br>
+                  <em style="font-size:10px; color:#666;">Performance conforme aux attendus</em>
+                </td>
+                <td>Départ</td>
+                <td>
+                   <span class="tag" style="background:#e8f5e9; color:#2e7d32">Priorité : Stabilisation technique pour progresser</span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td><strong>Karim Zaki</strong></td>
+                <td>
+                  9.2 s<br>
+                  <em style="font-size:10px; color:#666;">Performance très avancée</em>
+                </td>
+                <td>Création Vitesse</td>
+                <td>
+                   <span class="tag" style="background:#e8f5e9; color:#2e7d32">Priorité : Stabilisation technique pour progresser</span>
+                </td>
+              </tr>
+            
+          </tbody>
+        </table>
+
+        <div class="page-break"></div>
+
+        <!-- PAGE 3: ANALYSE DIDACTIQUE COLLECTIVE -->
+        <h1>3. Analyse Didactique & Interprétation</h1>
+        <p><em>Cette section propose une lecture pédagogique des données observées pour aider à la décision.</em></p>
+
+        <h2>Interprétation des obstacles majeurs</h2>
+        <div class="analysis-card">
+           L'observation des comportements moteurs fait émerger des obstacles communs :
+
+• **Départ** : Observé chez une partie significative de la classe (50%). Ce levier suggère une difficulté dans la réalisation motrice affectant directement l'efficacité. C'est souvent lié à un problème d'attention ou de posture initiale. 
+• **Création Vitesse** : Observé chez une partie significative de la classe (33%). Ce levier suggère une difficulté dans la réalisation motrice affectant directement l'efficacité. 
+• **Redressement** : Observé chez un groupe d'élèves identifié (17%). Ce levier suggère une difficulté dans la réalisation motrice affectant directement l'efficacité. 
+• **Maintien** : Observé chez un groupe d'élèves identifié (17%). Ce levier suggère une difficulté dans la réalisation motrice affectant directement l'efficacité. 
+
+        </div>
+
+        <!-- PAGE 4: TRAITEMENT & PISTES -->
+        <h1>4. Pistes de Régulation</h1>
+
+        <h2>Axes de travail prioritaires</h2>
+        <div class="treatment-card">
+           Au regard des leviers identifiés, les priorités de régulation sont :
+
+🎯 **Cibler : Départ**
+   → Proposer des situation aménagées (réduction de l'incertitude ou de la contrainte spatiales).
+   → Utiliser la vidéo ou l'observation par les pairs pour la prise de conscience.
+
+🎯 **Cibler : Création Vitesse**
+   → Proposer des situation aménagées (réduction de l'incertitude ou de la contrainte spatiales).
+   → Utiliser la vidéo ou l'observation par les pairs pour la prise de conscience.
+
+        </div>
+
+        <div class="footer">
+           Généré par AthletiSmart • Module Diagnostique • Outil d'aide à la décision
+        </div>
+
+      </body>
+    </html>
+  
